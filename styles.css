@@ -1,0 +1,51 @@
+/* 1 - Body */
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+}
+ 
+/* 2 - Header */
+header {
+    background-color: #2c3e50;
+    color: white;
+    width: 100%;
+    padding: 20px;
+}
+ 
+/* 3 - Strong inside header */
+header strong {
+    color: #f1c40f;
+}
+ 
+/* 4 - Navigation */
+nav {
+    background-color: #34495e;
+}
+ 
+/* 5 - Main */
+main {
+    width: 80%;
+    margin: 0 auto;
+}
+ 
+/* 6 - Section */
+section {
+    background-color: white;
+    margin: 20px 0;
+    padding: 20px;
+}
+ 
+/* 7 - H2 */
+h2 {
+    color: #2c3e50;
+}
+ 
+/* 8 - Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    height: 80px;
+    text-align: center;
+    padding-top: 30px;
+}
